@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="main w-full min-h-screen bg-gray-900 text-white p-3">
+    <div class="bg-gray-800 p-3 rounded-xl shadow-lg w-full max-w-md">
+        <a href="/" class="text-blue-400 hover:text-blue-300 text-sm">
+            ← Go back
+        </a>
+        <form action="/edit" method="post">
+            <input class="block mt-2 px-5 py-3 w-full bg-gray-800 text-white rounded-lg border border-gray-700 placeholder-gray-400  outline-none" placeholder="Previous Name" name="previous" value="<%= filename %>" readonly>
+
+            <input class="block mt-2 px-5 py-3 w-full bg-gray-800 text-white rounded-lg border border-gray-700 placeholder-gray-400  outline-none" type="text" placeholder="Update Name" name="new">
+
+            <input type="submit" value="Update Task"class="block mt-2 px-5 py-2 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl cursor-pointer ">
+        </form>
+    </div>
+</body>
+</html>
